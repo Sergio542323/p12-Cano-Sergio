@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;}
+
+nav {
+    background-color: rgb(255, 94, 0);
+    padding: 10px;}
+
+nav a {
+    color: black;
+    margin: 15px;
+    text-decoration: none;}
+
+main {
+    width: 80%;
+    margin: auto;}
+
+article {
+    padding: 15px 0;
+    border-bottom: 1px solid grey;}
+
+article a {
+    color: black;}
+
+article img {
+    width: 60%;}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;}
